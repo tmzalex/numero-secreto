@@ -65,8 +65,7 @@ function reiniciarJogo() {
     document.getElementById('reiniciar').setAttribute('disabled', true)
 }
 
-
-
+//thomaz gatinho 
 
 
 
